@@ -33,7 +33,7 @@ repository = "https://github.com/deeprave/dbutils"
 dev = [
     "pytest >= 9.2.0",
     "ruff >= 0.17.7",
-    "testcontainers >= 4.15.0",
+    "testcontainers >= 4.16.0",
 ]
 [tool.ruff]
 namespace-packages = ["dbscripts"]
